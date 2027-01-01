@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.json
+*.wav
+*.mp4
+*.ass
+output/
+final/
+__pycache__/
+.venv/
